@@ -1,0 +1,64 @@
+{
+  "dataset": "CIC-DDoS2019",
+  "experiment": "FAIR PREPARATION CLASS-AWARE FINAL",
+  "status": "FINAL_MAIN_FAIR_SAMPLE",
+  "source_directory": "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12",
+  "source_files": [
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\DrDoS_DNS.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\DrDoS_LDAP.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\DrDoS_MSSQL.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\DrDoS_NetBIOS.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\DrDoS_NTP.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\DrDoS_SNMP.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\DrDoS_SSDP.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\DrDoS_UDP.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\Syn.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\TFTP.csv",
+    "D:\\Dataset CIC DDOS 2019\\CIC DDOS 2019\\archive\\01-12\\UDPLag.csv"
+  ],
+  "total_source_rows_seen": 50063112,
+  "total_benign_rows_seen": 56863,
+  "total_attack_rows_seen": 50006249,
+  "fixed_total_sample_size_requested": 80000,
+  "fixed_benign_target": 20000,
+  "fixed_attack_target": 60000,
+  "sampling_strategy": "Class-aware global random-priority sampling across all 11 original CIC-DDoS2019 CSV files.",
+  "random_state": 42,
+  "test_size": 0.2,
+  "rows_after_structural_cleanup": 79993,
+  "feature_count": 71,
+  "train_rows": 63994,
+  "test_rows": 15999,
+  "train_label_distribution": {
+    "0": 15994,
+    "1": 48000
+  },
+  "test_label_distribution": {
+    "0": 3999,
+    "1": 12000
+  },
+  "identifier_columns_removed": [
+    "Flow_ID",
+    "Source_IP",
+    "Destination_IP",
+    "Timestamp"
+  ],
+  "all_nan_columns_removed": [],
+  "constant_columns_removed": [
+    "Bwd_PSH_Flags",
+    "Fwd_URG_Flags",
+    "Bwd_URG_Flags",
+    "FIN_Flag_Count",
+    "PSH_Flag_Count",
+    "ECE_Flag_Count",
+    "Fwd_Avg_Bytes_Bulk",
+    "Fwd_Avg_Packets_Bulk",
+    "Fwd_Avg_Bulk_Rate",
+    "Bwd_Avg_Bytes_Bulk",
+    "Bwd_Avg_Packets_Bulk",
+    "Bwd_Avg_Bulk_Rate"
+  ],
+  "duplicates_removed": 7,
+  "pre_split_learned_operations": [],
+  "downstream_rule": "Baseline, PCA, Autoencoder and BAPM-R must use these exact locked FAIR Train/Test files."
+}

@@ -1,0 +1,44 @@
+{
+  "dataset": "CICIoT2023",
+  "experiment": "FAIR PREPARATION FIXED",
+  "reference_protocol": "Final Edge-IIoTset FAIR protocol",
+  "source_file": "D:\\Dataset CICIoT2023\\Test Data\\CICIOT23\\train\\train.csv",
+  "fixed_sample_size_requested": 80000,
+  "random_state": 42,
+  "test_size": 0.2,
+  "rows_after_structural_cleanup": 79972,
+  "feature_count": 40,
+  "train_rows": 63977,
+  "test_rows": 15995,
+  "train_label_distribution": {
+    "0": 1521,
+    "1": 62456
+  },
+  "test_label_distribution": {
+    "0": 380,
+    "1": 15615
+  },
+  "duplicates_removed": 28,
+  "all_nan_columns_removed": [],
+  "constant_columns_removed": [
+    "ece_flag_number",
+    "cwr_flag_number",
+    "Telnet",
+    "SMTP",
+    "IRC",
+    "DHCP"
+  ],
+  "pre_split_learned_operations": [],
+  "forbidden_before_split": [
+    "encoder fitting",
+    "imputer fitting",
+    "winsorizer fitting",
+    "scaler fitting",
+    "PCA fitting",
+    "Autoencoder training",
+    "BAPM feature construction/scoring/selection",
+    "LightGBM training",
+    "threshold tuning"
+  ],
+  "downstream_rule": "Baseline, PCA, Autoencoder and BAPM-R must all use these exact prepared Train/Test files."
+}

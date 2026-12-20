@@ -1,0 +1,101 @@
+Dataset,Method,Test,F1_mean,F1_sd,FPR_mean,FPR_sd,n
+Edge-IIoTset,BAPM-R,Clean,1.0,0.0,0.0,0.0,20
+Edge-IIoTset,BAPM-R,Stress_Mild,0.9777,0.0003,0.0093,0.0002,20
+Edge-IIoTset,BAPM-R,Stress_Moderate,0.9451,0.0012,0.023,0.001,20
+Edge-IIoTset,BAPM-R,Stress_Severe,0.882,0.0013,0.0517,0.0012,20
+Edge-IIoTset,BAPM-R + aug (all noise types),Clean,0.9835,0.0025,0.0,0.0,20
+Edge-IIoTset,BAPM-R + aug (all noise types),Stress_Mild,0.9819,0.0018,0.0002,0.0001,20
+Edge-IIoTset,BAPM-R + aug (all noise types),Stress_Moderate,0.9779,0.0022,0.0012,0.0003,20
+Edge-IIoTset,BAPM-R + aug (all noise types),Stress_Severe,0.9708,0.0031,0.0031,0.0005,20
+Edge-IIoTset,BAPM-R + aug (Gaussian only),Clean,1.0,0.0,0.0,0.0,20
+Edge-IIoTset,BAPM-R + aug (Gaussian only),Stress_Mild,0.9777,0.0003,0.0093,0.0002,20
+Edge-IIoTset,BAPM-R + aug (Gaussian only),Stress_Moderate,0.9451,0.0012,0.023,0.001,20
+Edge-IIoTset,BAPM-R + aug (Gaussian only),Stress_Severe,0.882,0.0013,0.0517,0.0012,20
+Edge-IIoTset,Baseline,Clean,1.0,0.0,0.0,0.0,20
+Edge-IIoTset,Baseline,Stress_Mild,0.9687,0.0006,0.0166,0.0002,20
+Edge-IIoTset,Baseline,Stress_Moderate,0.9219,0.0006,0.0441,0.0002,20
+Edge-IIoTset,Baseline,Stress_Severe,0.8446,0.0012,0.0885,0.0004,20
+Edge-IIoTset,Baseline + aug (all noise types),Clean,0.981,0.0057,0.0,0.0,20
+Edge-IIoTset,Baseline + aug (all noise types),Stress_Mild,0.9796,0.0049,0.0002,0.0001,20
+Edge-IIoTset,Baseline + aug (all noise types),Stress_Moderate,0.9757,0.0042,0.0011,0.0003,20
+Edge-IIoTset,Baseline + aug (all noise types),Stress_Severe,0.9674,0.0037,0.003,0.0009,20
+Edge-IIoTset,Baseline + aug (Mild only),Clean,0.9655,0.0119,0.0,0.0,20
+Edge-IIoTset,Baseline + aug (Mild only),Stress_Mild,0.9606,0.0081,0.0002,0.0001,20
+Edge-IIoTset,Baseline + aug (Mild only),Stress_Moderate,0.9554,0.0071,0.0027,0.0004,20
+Edge-IIoTset,Baseline + aug (Mild only),Stress_Severe,0.9402,0.0082,0.0084,0.0012,20
+Edge-IIoTset,Baseline + aug (Gaussian only),Clean,1.0,0.0,0.0,0.0,20
+Edge-IIoTset,Baseline + aug (Gaussian only),Stress_Mild,0.9687,0.0006,0.0166,0.0002,20
+Edge-IIoTset,Baseline + aug (Gaussian only),Stress_Moderate,0.9219,0.0006,0.0441,0.0002,20
+Edge-IIoTset,Baseline + aug (Gaussian only),Stress_Severe,0.8446,0.0012,0.0885,0.0004,20
+Edge-IIoTset,Baseline + aug (substitution only),Clean,0.9779,0.0072,0.0,0.0,20
+Edge-IIoTset,Baseline + aug (substitution only),Stress_Mild,0.9447,0.0067,0.0162,0.0049,20
+Edge-IIoTset,Baseline + aug (substitution only),Stress_Moderate,0.9297,0.0081,0.0245,0.0066,20
+Edge-IIoTset,Baseline + aug (substitution only),Stress_Severe,0.9029,0.0098,0.0425,0.0086,20
+CICIoT2023,BAPM-R,Clean,0.9943,0.0009,0.0108,0.0077,20
+CICIoT2023,BAPM-R,Stress_Mild,0.994,0.001,0.0667,0.0381,20
+CICIoT2023,BAPM-R,Stress_Moderate,0.9941,0.0009,0.1003,0.0517,20
+CICIoT2023,BAPM-R,Stress_Severe,0.9938,0.0007,0.1274,0.0669,20
+CICIoT2023,BAPM-R + aug (all noise types),Clean,0.9936,0.0009,0.0043,0.004,20
+CICIoT2023,BAPM-R + aug (all noise types),Stress_Mild,0.9932,0.0008,0.0051,0.0052,20
+CICIoT2023,BAPM-R + aug (all noise types),Stress_Moderate,0.993,0.0008,0.0058,0.0068,20
+CICIoT2023,BAPM-R + aug (all noise types),Stress_Severe,0.9928,0.0007,0.0062,0.0071,20
+CICIoT2023,BAPM-R + aug (Gaussian only),Clean,0.9936,0.001,0.0038,0.005,20
+CICIoT2023,BAPM-R + aug (Gaussian only),Stress_Mild,0.9932,0.0009,0.0039,0.0049,20
+CICIoT2023,BAPM-R + aug (Gaussian only),Stress_Moderate,0.9931,0.0009,0.0054,0.0066,20
+CICIoT2023,BAPM-R + aug (Gaussian only),Stress_Severe,0.9929,0.0008,0.0067,0.0077,20
+CICIoT2023,"BAPM-R V5+Dev (CICIoT2023, post hoc)",Clean,0.9938,0.001,0.0079,0.007,20
+CICIoT2023,"BAPM-R V5+Dev (CICIoT2023, post hoc)",Stress_Mild,0.9929,0.0011,0.0134,0.0107,20
+CICIoT2023,"BAPM-R V5+Dev (CICIoT2023, post hoc)",Stress_Moderate,0.9928,0.0011,0.0201,0.0135,20
+CICIoT2023,"BAPM-R V5+Dev (CICIoT2023, post hoc)",Stress_Severe,0.9928,0.001,0.0312,0.022,20
+CICIoT2023,Baseline,Clean,0.9937,0.0012,0.0058,0.0053,20
+CICIoT2023,Baseline,Stress_Mild,0.9932,0.0012,0.0154,0.0122,20
+CICIoT2023,Baseline,Stress_Moderate,0.9932,0.0013,0.0195,0.0156,20
+CICIoT2023,Baseline,Stress_Severe,0.993,0.0013,0.027,0.0206,20
+CICIoT2023,Baseline + aug (all noise types),Clean,0.9932,0.0007,0.0028,0.003,20
+CICIoT2023,Baseline + aug (all noise types),Stress_Mild,0.9931,0.0007,0.0033,0.0032,20
+CICIoT2023,Baseline + aug (all noise types),Stress_Moderate,0.993,0.0008,0.0032,0.0029,20
+CICIoT2023,Baseline + aug (all noise types),Stress_Severe,0.993,0.0007,0.0059,0.0041,20
+CICIoT2023,Baseline + aug (Mild only),Clean,0.9941,0.0012,0.0053,0.0044,20
+CICIoT2023,Baseline + aug (Mild only),Stress_Mild,0.9934,0.0011,0.0072,0.0066,20
+CICIoT2023,Baseline + aug (Mild only),Stress_Moderate,0.9935,0.001,0.0128,0.0114,20
+CICIoT2023,Baseline + aug (Mild only),Stress_Severe,0.9935,0.001,0.0207,0.0171,20
+CICIoT2023,Baseline + aug (Gaussian only),Clean,0.9935,0.0008,0.0037,0.0037,20
+CICIoT2023,Baseline + aug (Gaussian only),Stress_Mild,0.9934,0.0008,0.0042,0.0044,20
+CICIoT2023,Baseline + aug (Gaussian only),Stress_Moderate,0.9934,0.0008,0.0053,0.0041,20
+CICIoT2023,Baseline + aug (Gaussian only),Stress_Severe,0.9934,0.0007,0.0078,0.0066,20
+CICIoT2023,Baseline + aug (substitution only),Clean,0.9942,0.0009,0.0099,0.007,20
+CICIoT2023,Baseline + aug (substitution only),Stress_Mild,0.9939,0.0009,0.0232,0.0154,20
+CICIoT2023,Baseline + aug (substitution only),Stress_Moderate,0.9935,0.0009,0.045,0.0249,20
+CICIoT2023,Baseline + aug (substitution only),Stress_Severe,0.9935,0.0007,0.0501,0.03,20
+CIC-DDoS2019,BAPM-R,Clean,0.9998,0.0,0.0006,0.0001,20
+CIC-DDoS2019,BAPM-R,Stress_Mild,0.962,0.0348,0.0841,0.0069,20
+CIC-DDoS2019,BAPM-R,Stress_Moderate,0.9527,0.0383,0.1159,0.014,20
+CIC-DDoS2019,BAPM-R,Stress_Severe,0.9393,0.0409,0.1745,0.0224,20
+CIC-DDoS2019,BAPM-R + aug (all noise types),Clean,0.9996,0.0001,0.0013,0.0004,20
+CIC-DDoS2019,BAPM-R + aug (all noise types),Stress_Mild,0.9991,0.0001,0.0038,0.0011,20
+CIC-DDoS2019,BAPM-R + aug (all noise types),Stress_Moderate,0.9984,0.0003,0.0057,0.0024,20
+CIC-DDoS2019,BAPM-R + aug (all noise types),Stress_Severe,0.9966,0.0008,0.0157,0.0057,20
+CIC-DDoS2019,BAPM-R + aug (Gaussian only),Clean,0.9998,0.0001,0.001,0.0003,20
+CIC-DDoS2019,BAPM-R + aug (Gaussian only),Stress_Mild,0.9954,0.0005,0.0244,0.0034,20
+CIC-DDoS2019,BAPM-R + aug (Gaussian only),Stress_Moderate,0.9879,0.0014,0.0636,0.0089,20
+CIC-DDoS2019,BAPM-R + aug (Gaussian only),Stress_Severe,0.9755,0.0024,0.1314,0.0168,20
+CIC-DDoS2019,Baseline,Clean,0.9998,0.0001,0.001,0.0003,20
+CIC-DDoS2019,Baseline,Stress_Mild,0.923,0.0281,0.0742,0.0145,20
+CIC-DDoS2019,Baseline,Stress_Moderate,0.9084,0.0301,0.115,0.0183,20
+CIC-DDoS2019,Baseline,Stress_Severe,0.8928,0.0303,0.1789,0.021,20
+CIC-DDoS2019,Baseline + aug (all noise types),Clean,0.9997,0.0001,0.0007,0.0003,20
+CIC-DDoS2019,Baseline + aug (all noise types),Stress_Mild,0.9997,0.0001,0.001,0.0004,20
+CIC-DDoS2019,Baseline + aug (all noise types),Stress_Moderate,0.9996,0.0001,0.0012,0.0004,20
+CIC-DDoS2019,Baseline + aug (all noise types),Stress_Severe,0.9994,0.0001,0.0022,0.0007,20
+CIC-DDoS2019,Baseline + aug (Mild only),Clean,0.9997,0.0001,0.0009,0.0002,20
+CIC-DDoS2019,Baseline + aug (Mild only),Stress_Mild,0.9995,0.0001,0.0015,0.0003,20
+CIC-DDoS2019,Baseline + aug (Mild only),Stress_Moderate,0.9989,0.0003,0.0044,0.0015,20
+CIC-DDoS2019,Baseline + aug (Mild only),Stress_Severe,0.9943,0.0028,0.0312,0.0175,20
+CIC-DDoS2019,Baseline + aug (Gaussian only),Clean,0.9998,0.0001,0.0009,0.0003,20
+CIC-DDoS2019,Baseline + aug (Gaussian only),Stress_Mild,0.9956,0.0004,0.0246,0.0024,20
+CIC-DDoS2019,Baseline + aug (Gaussian only),Stress_Moderate,0.9883,0.0015,0.0663,0.009,20
+CIC-DDoS2019,Baseline + aug (Gaussian only),Stress_Severe,0.9765,0.0029,0.1346,0.0172,20
+CIC-DDoS2019,Baseline + aug (substitution only),Clean,0.9998,0.0,0.0004,0.0002,20
+CIC-DDoS2019,Baseline + aug (substitution only),Stress_Mild,0.9144,0.0147,0.1269,0.0467,20
+CIC-DDoS2019,Baseline + aug (substitution only),Stress_Moderate,0.8969,0.0156,0.1881,0.0608,20
+CIC-DDoS2019,Baseline + aug (substitution only),Stress_Severe,0.8761,0.0165,0.2835,0.0611,20

@@ -1,0 +1,33 @@
+Columns (47):
+flow_duration, Header_Length, Protocol Type, Duration, Rate, Srate, Drate, fin_flag_number, syn_flag_number, rst_flag_number, psh_flag_number, ack_flag_number, ece_flag_number, cwr_flag_number, ack_count, syn_count, fin_count, urg_count, rst_count, HTTP, HTTPS, DNS, Telnet, SMTP, SSH, IRC, TCP, UDP, DHCP, ARP, ICMP, IPv, LLC, Tot sum, Min, Max, AVG, Std, Tot size, IAT, Number, Magnitue, Radius, Covariance, Variance, Weight, label
+
+Label column: label
+Rows read: 1176851
+
+IAT overall: min=0  median=8.31245e+07  max=1.67639e+08
+IAT Benign: n=27709  min=1.19209e-06  median=0.044281  max=1.66526e+08
+IAT Attack: n=1149142  min=0  median=8.31245e+07  max=1.67639e+08
+Share of IAT values above 1,000,000: 0.9790
+Share of IAT values above 80,000,000: 0.9781
+
+Number Benign, most common values:
+Number
+5.5     13951
+13.5    13736
+2.0         3
+11.0        2
+1.5         2
+15.0        2
+2.5         2
+12.5        2
+
+Number Attack, most common values:
+Number
+9.500     1126585
+13.500      10683
+5.500       10570
+9.000          44
+3.500          25
+9.056          23
+9.395          23
+9.045          23

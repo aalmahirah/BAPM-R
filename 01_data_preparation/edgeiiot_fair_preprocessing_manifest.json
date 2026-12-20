@@ -1,0 +1,61 @@
+{
+  "experiment": "Edge-IIoTset Fair Comparison — shortcut-corrected",
+  "source_csv": "D:\\Dataset Edge-IIoTset\\archive\\Edge-IIoTset dataset\\Selected dataset for ML and DL\\DNN-EdgeIIoT-dataset.csv",
+  "random_state": 42,
+  "test_size": 0.2,
+  "sampling_enabled": true,
+  "sample_size": 80000,
+  "train_rows": 62364,
+  "test_rows": 15591,
+  "feature_count_before_downstream_processing": 41,
+  "train_label_distribution": {
+    "0": 45238,
+    "1": 17126
+  },
+  "test_label_distribution": {
+    "0": 11309,
+    "1": 4282
+  },
+  "removed_leakage_columns": [
+    "frame_time",
+    "ip_src_host",
+    "ip_dst_host",
+    "icmp_transmit_timestamp",
+    "udp_time_delta",
+    "mqtt_msgtype",
+    "mbtcp_trans_id",
+    "mbtcp_unit_id",
+    "Attack_type"
+  ],
+  "removed_common_shortcut_features": [
+    "icmp_checksum",
+    "tcp_ack",
+    "tcp_checksum",
+    "udp_port",
+    "dns_qry_name_len",
+    "mqtt_conack_flags",
+    "mqtt_msg",
+    "mqtt_protoname"
+  ],
+  "removed_all_nan_columns": [],
+  "removed_constant_columns": [
+    "icmp_unused",
+    "http_tls_port",
+    "dns_qry_type",
+    "mqtt_msg_decoded_as"
+  ],
+  "duplicates_removed": 2045,
+  "NOT_PERFORMED_BEFORE_SPLIT": [
+    "categorical encoder fitting",
+    "median imputer fitting",
+    "winsorization quantile fitting",
+    "RobustScaler fitting",
+    "PCA fitting",
+    "Autoencoder fitting",
+    "BAPM behavioral feature synthesis",
+    "BAPM perturbation/stability scoring",
+    "Mutual Information feature scoring",
+    "BAPM feature selection",
+    "LightGBM training"
+  ]
+}
